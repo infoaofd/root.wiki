@@ -1,7 +1,7 @@
 # Infoaofd
 
-Shell Script
-WRF
-GrADS
-NCL
-Fortran
+* Shell Script
+* WRF
+* GrADS
+* NCL
+* Fortran
