@@ -1,6 +1,7 @@
 # Infoaofd
 
-* Shell Script
+* bash
+* csh
 * WRF
 * GrADS
 * NCL
